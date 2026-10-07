@@ -1,0 +1,6 @@
+web:
+  image:
+    tag: sha-f6b768e21acd
+worker:
+  image:
+    tag: sha-f6b768e21acd
