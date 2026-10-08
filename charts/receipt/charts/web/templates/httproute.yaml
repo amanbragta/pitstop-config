@@ -1,0 +1,17 @@
+apiVersion: gateway.networking.k8s.io/v1
+kind: HTTPRoute
+metadata:
+  name: {{ .Release.Name }}-web
+  labels:
+    app.kubernetes.io/name: web
+    app.kubernetes.io/instance: {{ .Release.Name }}
+spec:
+  parentRefs:
+    - name: {{ .Values.route.gateway.name }}
+      namespace: {{ .Values.route.gateway.namespace }}
+  hostnames:
+    - {{ required "web.route.hostname is not set - set it in envs/<env>/values.yaml" .Values.route.hostname | quote }}
+  rules:
+    - backendRefs:
+        - name: {{ .Release.Name }}-web
+          port: 80

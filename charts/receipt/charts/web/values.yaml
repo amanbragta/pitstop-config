@@ -1,0 +1,21 @@
+replicaCount: 1
+
+image:
+  repository: ghcr.io/amanbragta/receipt-web
+  # No default tag on purpose. CI sets it in envs/<env>/images.yaml,
+  # and the Deployment template refuses to render without one.
+  tag: ""
+
+resources:
+  requests:
+    cpu: 50m
+    memory: 128Mi
+  limits:
+    memory: 256Mi
+
+route:
+  # No default on purpose - set per environment in envs/<env>/values.yaml.
+  hostname: ""
+  gateway:
+    name: public
+    namespace: gateway

@@ -3,3 +3,6 @@ name: receipt
 description: Receipt tracker — Next.js web app and OCR worker, deployed together
 type: application
 version: 0.1.0
+dependencies:
+  - name: web
+    version: 0.1.0
