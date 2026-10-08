@@ -1,0 +1,8 @@
+# Umbrella chart defaults.
+#
+# Almost everything lives somewhere more specific:
+#   charts/web/values.yaml, charts/worker/values.yaml  - per-service defaults
+#   envs/<env>/values.yaml                             - per-environment settings
+#   envs/<env>/images.yaml                             - image tags (written by CI)
+#
+# Only settings shared by BOTH services go here.
