@@ -1,0 +1,7 @@
+# Production settings. Human-owned.
+# Image tags are NOT set here - CI writes them to images.yaml next to this file.
+
+web:
+  replicaCount: 2
+  route:
+    hostname: receipts.127.0.0.1.nip.io
