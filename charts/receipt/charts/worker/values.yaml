@@ -1,0 +1,14 @@
+replicaCount: 1
+
+image:
+  repository: ghcr.io/amanbragta/receipt-worker
+  # No default tag on purpose. CI sets it in envs/<env>/images.yaml,
+  # and the Deployment template refuses to render without one.
+  tag: ""
+
+resources:
+  requests:
+    cpu: 10m
+    memory: 64Mi
+  limits:
+    memory: 128Mi
