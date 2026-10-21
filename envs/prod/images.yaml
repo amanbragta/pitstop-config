@@ -1,6 +1,6 @@
 web:
   image:
-    tag: sha-adf79d2ab7a3
+    tag: sha-000000000000
 worker:
   image:
     tag: sha-adf79d2ab7a3
