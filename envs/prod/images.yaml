@@ -1,6 +1,6 @@
 web:
   image:
-    tag: sha-adf79d2ab7a3
+    tag: sha-4d614d838419
 worker:
   image:
-    tag: sha-adf79d2ab7a3
+    tag: sha-4d614d838419
