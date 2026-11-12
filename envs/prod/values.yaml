@@ -3,5 +3,3 @@
 
 web:
   replicaCount: 2
-  route:
-    hostname: receipts.127.0.0.1.nip.io

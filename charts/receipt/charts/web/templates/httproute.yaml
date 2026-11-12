@@ -9,8 +9,10 @@ spec:
   parentRefs:
     - name: {{ .Values.route.gateway.name }}
       namespace: {{ .Values.route.gateway.namespace }}
+  {{- with .Values.route.hostname }}
   hostnames:
-    - {{ required "web.route.hostname is not set - set it in envs/<env>/values.yaml" .Values.route.hostname | quote }}
+    - {{ . | quote }}
+  {{- end }}
   rules:
     - backendRefs:
         - name: {{ .Release.Name }}-web

@@ -14,7 +14,9 @@ resources:
     memory: 256Mi
 
 route:
-  # No default on purpose - set per environment in envs/<env>/values.yaml.
+  # Optional. Empty = the route matches every hostname (no domain yet, so the
+  # app is opened via the load balancer's own address). Set it per environment
+  # in envs/<env>/values.yaml once a domain exists.
   hostname: ""
   gateway:
     name: public
