@@ -5,6 +5,11 @@ metadata:
   namespace: gateway
 spec:
   gatewayClassName: envoy
+  infrastructure:
+    parametersRef:
+      group: gateway.envoyproxy.io
+      kind: EnvoyProxy
+      name: public-nlb
   listeners:
     - name: http
       protocol: HTTP
