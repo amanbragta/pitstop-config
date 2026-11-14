@@ -13,7 +13,9 @@ spec:
       valuesObject:
         clusterName: receipt
         region: us-east-1
-        vpcId: vpc-0e9d33829cd967c6a
+        vpcTags:
+          Name: receipt-vpc
+          ManagedBy: terraform
         serviceAccount:
           name: aws-load-balancer-controller
         enableServiceMutatorWebhook: false
