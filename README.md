@@ -1,1 +1,1 @@
-# receipt-config
+# pitstop-config

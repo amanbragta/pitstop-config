@@ -1,7 +1,7 @@
 replicaCount: 1
 
 image:
-  repository: ghcr.io/amanbragta/receipt-web
+  repository: ghcr.io/amanbragta/pitstop-web
   # No default tag on purpose. CI sets it in envs/<env>/images.yaml,
   # and the Deployment template refuses to render without one.
   tag: ""
